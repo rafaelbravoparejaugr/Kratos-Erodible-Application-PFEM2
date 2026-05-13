@@ -1,0 +1,381 @@
+ |  /           |             
+ ' /   __| _` | __|  _ \   __|
+ . \  |   (   | |   (   |\__ \ 
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 4.0.10382
+Initializing KratosIncompressibleFluidApplication... 
+Initializing KratosIncompressibleFluidApplication...Register completed 
+Initializing KratosIncompressibleFluidApplication...variables succesfully registered 
+Initializing KratosIncompressibleFluidApplication...elements succesfully registered 
+Initializing KratosFluidDynamicsApplication... 
+Initializing KratosExternalSolversApplication... 
+Initializing Kratos MeshingApplication... 
+Reading Nodes : 652 nodes read
+Reading Elements : 2714 FractionalStep3D read
+lines read : 10244
+No inverted elements found
+No inverted conditions found
+channelFluid opened for io
+channelFluid.node opened for io
+channelFluid.prop opened for io
+channelFluid.elem opened for io
+channelFluid.cond opened for io
+channelFluid.init opened for io
+initializing result files
+Fractional velocity relative error: 0.738248
+Fractional velocity relative error: 0.696981
+Fractional velocity relative error: 0.440225
+Fractional velocity relative error: 0.343544
+Fractional velocity iterations did not converge.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.358536
+Fractional velocity relative error: 0.247422
+Fractional velocity relative error: 0.197335
+Fractional velocity relative error: 0.172246
+Fractional velocity iterations did not converge.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.257778
+Fractional velocity relative error: 0.1552
+Fractional velocity relative error: 0.033536
+Fractional velocity relative error: 0.0032383
+Fractional velocity iterations did not converge.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.0223258
+Fractional velocity relative error: 0.000914457
+Fractional velocity converged in 2 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.00989227
+Fractional velocity relative error: 0.000276894
+Fractional velocity converged in 2 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.00745708
+Fractional velocity relative error: 1.97241e-05
+Fractional velocity converged in 2 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.0038949
+Fractional velocity relative error: 5.09056e-06
+Fractional velocity converged in 2 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.0037058
+Fractional velocity relative error: 3.88078e-06
+Fractional velocity converged in 2 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.00241703
+Fractional velocity relative error: 2.8787e-06
+Fractional velocity converged in 2 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.00104941
+Fractional velocity relative error: 1.6558e-06
+Fractional velocity converged in 2 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.00116103
+Fractional velocity relative error: 1.2388e-06
+Fractional velocity converged in 2 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.00134015
+Fractional velocity relative error: 1.28889e-06
+Fractional velocity converged in 2 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000994655
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000568836
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.00051556
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000537601
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000430477
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000324954
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000310119
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000297616
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000251439
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000212979
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000202481
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000196054
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000182548
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000169565
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000160599
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000152018
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000142338
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000133054
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.00012481
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000117212
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000110315
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 0.000104334
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 9.89343e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 9.36853e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 8.85891e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 8.38693e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 7.96246e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 7.58436e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 7.2498e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 6.9516e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 6.67885e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 6.42574e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 6.19486e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 5.99001e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 5.80913e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 5.64353e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 5.4813e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 5.3103e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 5.12065e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 4.90634e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 4.66531e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Fractional velocity relative error: 4.39856e-05
+Fractional velocity converged in 1 iterations.
+Calculating Pressure.
+Updating Velocity.
+Importing KratosIncompressibleFluidApplication
+Initializing  KratosIncompressibleFluidApplication
+Importing KratosFluidDynamicsApplication
+Initializing  KratosIncompressibleFluidApplication
+Initializing  KratosFluidDynamicsApplication
+Importing KratosExternalSolversApplication
+Initializing  KratosIncompressibleFluidApplication
+Initializing  KratosFluidDynamicsApplication
+Initializing  KratosExternalSolversApplication
+Importing KratosMeshingApplication
+Initializing  KratosIncompressibleFluidApplication
+Initializing  KratosMeshingApplication
+Initializing  KratosFluidDynamicsApplication
+Initializing  KratosExternalSolversApplication
+variables for the vms fluid solver added correctly
+dofs for the vms fluid solver added correctly
+finished initialization of the fluid strategy
+fluid solver created
+[]
+STEP =  1
+TIME =  0.1
+STEP =  2
+TIME =  0.2
+STEP =  3
+TIME =  0.30000000000000004
+Calculating divergence-free initial condition
+STEP =  4
+TIME =  0.4
+STEP =  5
+TIME =  0.5
+STEP =  6
+TIME =  0.6
+STEP =  7
+TIME =  0.7
+STEP =  8
+TIME =  0.7999999999999999
+STEP =  9
+TIME =  0.8999999999999999
+STEP =  10
+TIME =  0.9999999999999999
+STEP =  11
+TIME =  1.0999999999999999
+STEP =  12
+TIME =  1.2
+STEP =  13
+TIME =  1.3
+STEP =  14
+TIME =  1.4000000000000001
+STEP =  15
+TIME =  1.5000000000000002
+STEP =  16
+TIME =  1.6000000000000003
+STEP =  17
+TIME =  1.7000000000000004
+STEP =  18
+TIME =  1.8000000000000005
+STEP =  19
+TIME =  1.9000000000000006
+STEP =  20
+TIME =  2.0000000000000004
+STEP =  21
+TIME =  2.1000000000000005
+STEP =  22
+TIME =  2.2000000000000006
+STEP =  23
+TIME =  2.3000000000000007
+STEP =  24
+TIME =  2.400000000000001
+STEP =  25
+TIME =  2.500000000000001
+STEP =  26
+TIME =  2.600000000000001
+STEP =  27
+TIME =  2.700000000000001
+STEP =  28
+TIME =  2.800000000000001
+STEP =  29
+TIME =  2.9000000000000012
+STEP =  30
+TIME =  3.0000000000000013
+STEP =  31
+TIME =  3.1000000000000014
+STEP =  32
+TIME =  3.2000000000000015
+STEP =  33
+TIME =  3.3000000000000016
+STEP =  34
+TIME =  3.4000000000000017
+STEP =  35
+TIME =  3.5000000000000018
+STEP =  36
+TIME =  3.600000000000002
+STEP =  37
+TIME =  3.700000000000002
+STEP =  38
+TIME =  3.800000000000002
+STEP =  39
+TIME =  3.900000000000002
+STEP =  40
+TIME =  4.000000000000002
+STEP =  41
+TIME =  4.100000000000001
+STEP =  42
+TIME =  4.200000000000001
+STEP =  43
+TIME =  4.300000000000001
+STEP =  44
+TIME =  4.4
+STEP =  45
+TIME =  4.5
+STEP =  46
+TIME =  4.6
+STEP =  47
+TIME =  4.699999999999999
+STEP =  48
+TIME =  4.799999999999999
+STEP =  49
+TIME =  4.899999999999999
+STEP =  50
+TIME =  4.999999999999998
+STEP =  51
+TIME =  5.099999999999998
+KRATOS TERMINATED CORRECTLY
